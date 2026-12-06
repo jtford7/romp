@@ -1,0 +1,43 @@
+/* Palette drawn from Jacob's selected otter logo. */
+:root{--water:#00a5f5;--water-dark:#006fa6;--water-soft:#e4f5ff;--water-pale:#f3faff;--otter:#bd652c;--otter-dark:#4a210e;--cream:#fff5e3;--cream-line:#e9dbc6;--muted:#756e67;--line:#e0e9ed;--green:var(--water-dark);color:var(--otter-dark);background:#fffdfa}
+body{background:#fffdfa}h1,h2,h3{color:var(--otter-dark)}
+.sidebar{background:var(--water-pale);border-color:#d4e8f3;overflow-y:auto}.sidebar nav,.sidebar-bottom{flex-shrink:0}
+.brand{padding:0 8px;display:block;width:max-content;letter-spacing:normal}
+.brand img{width:128px;height:auto;max-width:100%;display:block}
+.workspace{color:var(--otter-dark);margin-top:16px}
+nav a{color:#6c655f}nav a:hover{background:#eaf5fb}nav a.active{background:#dcefff;color:#075f8c;box-shadow:inset 3px 0 var(--water)}nav a.sub{border-color:#cce3ef}
+.nav-icon.sales{background:var(--water-dark)}.nav-icon.content{background:#a84e1b}
+.demo-banner{background:var(--cream);color:#785226;border-color:var(--cream-line)}
+header{background:#fffdfa;border-color:var(--line)}.search{color:#8a7667}.search input{color:var(--otter-dark)}
+.primary{background:var(--water-dark);color:white}.primary:hover{background:#005b88}.primary:active{background:#004f78}
+.secondary{background:#fffdf9;border-color:#d6e5ec;color:#08658f}.secondary:hover{background:var(--water-soft)}
+.text-button{color:#076891}.quiet{color:#7b726a}.quiet:hover{color:#076891}
+.home-brand{margin-bottom:22px;display:block}.home-brand img{width:190px;height:auto;display:block}.home-brand span{display:none}
+.intro,.stat span{color:#7c7269}.stat strong{color:var(--otter-dark)}.stat .submetric{color:#85796d}
+.attention-strip{background:var(--cream);border-color:var(--cream-line)}.attention-strip strong{color:#754018}.attention-strip p{color:#8b745f}
+.segments{background:#eaf4fa}.segments button{color:#57788a}.segments button.selected{background:var(--water-dark);color:white;box-shadow:0 1px 3px #006fa620}
+.feed-head h2 span,.feed-row time{color:#82786f}.feed-row .summary small{color:#82786f}
+.source-mark{background:#fff3df;border-color:#f0e0c7;color:#9b541f}.source-mark.call{background:#fff0d5;color:#95571f}.source-mark.social{background:#fcebdc;color:#a84e1b}.source-mark.email{background:#e4f4ff;color:#086b9e}.source-mark.form{background:#e6f7ff;color:#0073a9}.source-mark.note{background:#fff2d8;color:#896129}
+.profile b,.avatar{background:#e4f2fa;color:#126891}.profile{border-color:#d5e5ed}
+.pill{background:#edf6ed;color:#406b47}.pill.amber{background:#fff0d6;color:#855416}.pill.bad{background:#fae9e2;color:#9e4026}
+.records th{color:#8a7b6e;border-color:var(--line)}.records td{border-color:#eee7dd}.records tbody tr:hover{background:#f2f9fd}.records td small,.muted{color:#867b71}.company-chip b{background:#fff1dc;border-color:#f0dfc6;color:#995421}
+.toolbar select,.toolbar input,.compact-select{color:#6b5b4e;border-color:#dbe8ee;background:#fffdfa}
+.detail-block{border-color:#e9dfd1}.detail-block h3{background:#fff2df;color:#78451d}.dialog-body label{color:#7b6553}.dialog-body input,.dialog-body select,.dialog-body textarea{border-color:#dddcd2;color:var(--otter-dark);background:#fffefa}
+dialog{background:#fffdfa;color:var(--otter-dark);border-color:#d9e7ee}dialog::backdrop{background:#12394b55}dialog.record-drawer::backdrop{background:#12394b18}.dialog-head{border-color:var(--line)}
+.event-icon{background:#e6f5fe;color:#076d9d}.event p,.event-meta,.helper{color:#7b7167}.warning{background:var(--cream);color:#805421}
+.material-card{border-color:#e6ddce;background:#fffefa}.material-art{background:linear-gradient(145deg,#eef9ff,#fff3df);color:#8faebb}.material-art .pill{background:#fffefa;color:#826a55}.material-copy p{color:#857668}
+.folder{background:#fffefa;border-color:#e6ddce}.folder>span{color:#9b642f}.folder.selected{border-color:#7dbddd;background:#edf8ff}.folder strong{color:#5d3419}
+.stage{background:#f0f8fc;border-color:#dcebf3}.stage h3{color:#6b8390}.deal{background:#fffefa;border-color:#e4ddd1}.deal h3{color:#5d3419}.deal p{color:#8b7868}.deal select{color:#6d4d34;border-color:#e1d9cc;background:#fffefa}
+.draft-row{border-color:#eadfd1}.draft-row p{color:#827365}.chart-info{border-color:var(--water);background:#f2faff;color:#596f7a}.legend i{background:#007ab8}.legend i.search-series{background:#9c571f}.legend i.post-series{background:#be632a}
+.analytics-section h2 span,.connection p{color:#877c70}.mini-table td{border-color:#ede5da}.mini-table th,.mini-table td:last-child{color:#877565}.connection{border-color:#e9e0d4}.page-notice{color:#8d775f}
+.note-box{background:var(--cream);color:#715334}footer{color:#a18a74}#toast{background:var(--otter-dark)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[data-chart-day]:focus-visible{outline:2px solid var(--water-dark);outline-offset:3px}
+@media(max-width:700px){.brand img{width:105px;height:auto}.home-brand img{width:160px;height:auto}.home-brand{margin-bottom:20px}}
+
+/* Black interface text with lighter control backgrounds for contrast. */
+:root{--otter-dark:#000;--muted:#000;color:#000}
+body :is(h1,h2,h3,p,span,small,strong,b,label,a,button,input,select,textarea,time,th,td,footer),.workspace,.intro,.helper,.warning,.demo-banner,.muted,.chart-info,.connection,.note-box,.event-meta,.empty,.legend,.stat,.summary,.page-notice{color:#000!important}
+.primary,.segments button.selected{background:#00a5f5;color:#000!important}.primary:hover{background:#39b8f7;color:#000!important}.primary:active{background:#79d0fa;color:#000!important}#toast{background:#e4f5ff;color:#000!important;border:1px solid #b4dbee}
+.nav-icon.sales,.nav-icon.content{color:#fff!important}
+.nav-icon.sales *,.nav-icon.content *{color:#fff!important}
+.chart text{fill:#000}

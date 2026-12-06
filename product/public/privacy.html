@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Romp Privacy and Data Use</title>
+<style>
+:root{font-family:'DM Sans',system-ui,sans-serif;color:#302d29;background:#fff;line-height:1.65;font-size:15px}
+body{margin:0}main{max-width:760px;margin:0 auto;padding:40px 24px 64px}
+h1,h2{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.03em;color:#294e60}h1{font-size:32px;margin:24px 0 8px}h2{font-size:20px;margin:36px 0 10px}
+.draft{background:#fff7e6;border-left:3px solid #d9a441;padding:14px 18px;color:#6b4e12;font-size:13px}
+.muted{color:#646e72}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid #e5ebef}th{color:#527786;font-weight:600}
+a{color:#256b89}img{width:120px;height:80px;object-fit:contain;margin-left:-10px}code{font-size:13px;background:#f2f6f8;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+</style>
+</head>
+<body><main>
+<a href="/"><img src="/romp-logo.png" alt="Romp home" /></a>
+<p class="draft"><strong>Draft for review — not yet in effect.</strong> This page describes how the current Romp build handles data. The operator, contact address, retention periods and governing terms are placeholders to be completed before any public release.</p>
+<h1>Privacy and data use</h1>
+<p class="muted">Last updated October 10, 2026</p>
+<p>Romp is a shared workspace for small teams: it keeps inquiries, people, follow-ups and notes together, and can bring in context from tools your team chooses to connect. This page explains what Romp accesses, why, who can see it, and how to remove it.</p>
+
+<h2>Information you enter</h2>
+<p>Workspace members enter inquiries, people, companies, follow-ups and notes. Romp keeps an attributable history of these changes so the team can see who did what and when. Everything entered belongs to the workspace and is visible to its active members.</p>
+
+<h2>Signing in</h2>
+<p>When you sign in with Google, Romp asks only for your basic identity: your name, email address and a stable account identifier (<code>openid email profile</code>). Signing in does not give Romp access to your email or calendar. Company single sign-on, where offered, provides the same identity details from your organization's provider.</p>
+
+<h2 id="google">Connected Google accounts</h2>
+<p>A workspace administrator may separately connect a Google account. The connection screen shows exactly what will be imported, and the administrator must confirm that the imported context will be shared with every active member of the workspace before any import begins. The connected account can be different from the account used to sign in.</p>
+<table>
+<tr><th>Tool and permission</th><th>What Romp keeps</th><th>What Romp never keeps</th></tr>
+<tr><td>Google Calendar<br/><code>calendar.calendarlist.readonly</code>, <code>calendar.events.readonly</code></td><td>For the calendars and date range you select: event title, status, start and end times, time zones, recurrence identifiers, organizer and attendee email addresses.</td><td>Event descriptions, locations, attachments and conferencing details. Calendars you did not select.</td></tr>
+<tr><td>Gmail<br/><code>gmail.readonly</code></td><td>For incoming messages in the one label you select, within your chosen look-back window: sender, To and Cc recipients, subject, date, message and thread identifiers, labels, and a preview of up to 500 characters.</td><td>Message bodies, attachments and Bcc recipients. Other labels. Romp cannot send, change or delete email.</td></tr>
+</table>
+<p>Google's permissions allow reading more than your selection; Romp's server enforces the narrower selection and discards everything else. Romp also uses the connected account's email address and identifier (<code>openid email</code>) to confirm which account was authorized.</p>
+<p>We use this information only to show your team the related meetings and messages alongside their shared records, and to let members link that context to the right person. Romp does not create inquiries, tasks or contacts from it automatically.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Romp's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In particular:</p>
+<ul>
+<li>Google user data is used only to provide the user-facing features described above.</li>
+<li>It is not sold, and it is not used or transferred for advertising, retargeting, credit-worthiness or lending decisions, or to data brokers.</li>
+<li>It is not used to train artificial-intelligence or machine-learning models.</li>
+<li>People operating Romp do not read it, except with your explicit permission for a specific request, where necessary for security purposes such as investigating abuse, to comply with applicable law, or for internal operations using aggregated and anonymized data.</li>
+</ul>
+
+<h2>Who can see your data</h2>
+<p>Active members of a workspace can see that workspace's records and any imported context its administrators chose to share. People in other workspaces cannot. When a member's access is revoked, they lose access on their next request, and any connection they authorized is suspended until an administrator reconnects it.</p>
+<p>Romp relies on service providers to run the product: <strong>[database and authentication provider, e.g. Supabase]</strong>, <strong>[hosting provider, e.g. Cloudflare]</strong>, and Google's APIs for the tools you connect. They process data only to provide those services.</p>
+
+<h2>Security</h2>
+<p>Google access credentials are encrypted on Romp's server with keys that are never sent to the browser, never included in exports, and never written to logs. Database rules restrict every record to members of its workspace. Backups are encrypted with a separate key.</p>
+
+<h2>Disconnecting and deleting data</h2>
+<ul>
+<li><strong>Disconnect</strong> stops new imports immediately, asks Google to revoke Romp's access, and destroys the stored credentials. You can also remove access from your <a href="https://myaccount.google.com/permissions">Google Account permissions</a> page at any time.</li>
+<li><strong>Delete imported context</strong> removes the imported meeting and message details and identity links for that connection. Notes and follow-ups your team wrote are kept.</li>
+<li>Administrators can download a workspace export of business records and history at any time.</li>
+<li>Deleted information may persist in encrypted backups for up to <strong>[retention period]</strong> before those backups expire.</li>
+</ul>
+<p>To request deletion of a whole workspace or your account, contact <strong>[contact address]</strong>.</p>
+
+<h2>Changes and contact</h2>
+<p>We will update this page when Romp's data practices change and note the date above. Questions: <strong>[contact address]</strong>. Operator: <strong>[legal operator name and address]</strong>.</p>
+</main></body>
+</html>
